@@ -1,17 +1,3 @@
-Documentación del Proyecto GPS+ASEE 22/23 - Grupo B01
-
-# Equipo de trabajo
-
-El proyecto presentado en esta Wiki ha sido elaborado por los siguientes integrantes:
-
-* Francisco Javier Mesa Martín - fmesamar@alumnos.unex.es
-
-* Manuel Rodríguez Rodríguez - mrodrigunru@alumnos.unex.es
-
-* David Salguero Carrasco - dasalguer@alumnos.unex.es
-
-* Marcos Santos Muñoz - msantosby@alumnos.unex.es
-
 ***
 # Introducción
 
