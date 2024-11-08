@@ -1,4 +1,3 @@
-***
 # Introducción
 
 En la presente documentación se aborda el proceso seguido para la confección del proyecto compartido entre las asignaturas de Gestión de Proyectos Software (GPS) y Arquitecturas Software para Entornos Empresariales (ASEE), impartidas en el Grado en Ingeniería Informática en Ingeniería del Software (GIIIS) ofrecido por la Universidad de Extremadura (UEx) a través de la Escuela Politécnica de Cáceres.
