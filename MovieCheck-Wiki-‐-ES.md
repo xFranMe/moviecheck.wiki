@@ -1,8 +1,6 @@
 # Introducción
 
-Partiendo del marco básico de requisitos impuesto por el profesorado de las asignaturas mencionadas anteriormente, se ha decidido orientar el tema del proyecto a la gestión de preferencias del usuario en cuanto a obras cinematográficas.
-
-Teniendo en cuenta la temática seleccionada, en las siguientes secciones se procede a detallar cómo ha sido la elaboración del proyecto y qué decisiones se han ido tomando a lo largo de la misma. Se parte así desde su etapa más temprana, en la que solo se tiene una simple idea, pasando posteriormente por el análisis de los casos de uso, la metodología seguida, el diseño de la interfaz de usuario y su implementación, entre otros. Todo ello hasta llegar a un producto final de forma ordenada, coherente y que aporte valor añadido al usuario final.
+En las siguientes secciones se procede a detallar cómo ha sido la elaboración del proyecto y qué decisiones se han ido tomando a lo largo de la misma. Se parte así desde su etapa más temprana, en la que solo se tiene una simple idea, pasando posteriormente por el análisis de los casos de uso, el diseño de la interfaz de usuario y su implementación, entre otros. Todo ello hasta llegar a un producto final de forma coherente y ordenada.
 
 # Propuesta Inicial
 
@@ -10,7 +8,7 @@ La idea de partida es la construcción de una aplicación que permita al usuario
 
 ## Motivación
 
-Además del cine tradicional, a raíz de la muy reciente proliferación de plataformas digitales de contenido audiovisual y servicios en streaming, tales como Netflix, Disney+ o HBO, la persona de a pie cuenta cada vez con un mayor abanico de opciones a la hora de acceder a películas y series de televisión.
+Además del cine tradicional, a raíz de la proliferación de plataformas digitales de contenido audiovisual y servicios en streaming, tales como Netflix, Disney+ o HBO, la persona de a pie cuenta cada vez con un mayor abanico de opciones a la hora de acceder a películas y series de televisión.
 
 A partir de la anterior diversidad, se ha considerado de gran interés centralizar la gestión de este tipo de ocio en una única aplicación móvil que permita al usuario tratar con gran versatilidad sus preferencias en cuanto al contenido disponible, ya sea guardando sus obras favoritas, aquellas que tiene pendiente por ver o aportando sus propias valoraciones como referencia para el resto de usuarios.
 
@@ -34,7 +32,7 @@ A continuación, se presentan con mayor detalle las funcionalidades principales 
 
 En esta ocasión se indican todos los casos de uso que conforman la aplicación introducida. Se presentan así dos tipos de casos de uso: los casos de uso estructurales, que son aquellos que implican la creación de una nueva estructura en el modelo de base de datos, y los casos de uso no estructurales. Adicionalmente, se abordan los requisitos funcionales y no funcionales que también han sido tenidos en consideración.
 
-##  Casos de Uso Estructurales
+##  Casos de uso estructurales
 
 * Crear usuario
 * Marcar obra como “Favorita”
@@ -43,7 +41,7 @@ En esta ocasión se indican todos los casos de uso que conforman la aplicación 
 * Añadir valoración
 * Obtener datos procedentes de una API remota
 
-##  Casos de Uso No-Estructurales
+##  Casos de uso no estructurales
 
 * Eliminar usuario
 * Añadir pantalla de detalle de usuario (Consultar usuario)
@@ -74,13 +72,15 @@ Por su parte, los requisitos no funcionales definidos se engloban en los siguien
 * **Integridad**: los datos mostrados en todo momento deben ser correctos y estar actualizados.
 * **Rendimiento**: se busca una baja utilización de los recursos disponibles (por ejemplo, en el uso de la batería y memoria principal) al tratarse básicamente de una aplicación de gestión y consulta.
 
-# Diseño de la Interfaz de Usuario - Propuesta Inicial
+# Diseño de la Interfaz de Usuario
+
+##Propuesta inicial
 
 En este apartado se proporciona un vistazo a la propuesta inicial para la organización y el diseño de las pantallas de la aplicación.
 
-##  Mapa de Navegación
+###  Mapa de navegación
 
-### Pantallas
+#### Pantallas
 
 En un inicio, las pantallas consideradas han sido las listadas a continuación:
 
@@ -92,13 +92,13 @@ En un inicio, las pantallas consideradas han sido las listadas a continuación:
 * **Detalle de obra**: esta pantalla cuenta con dos _tabs_. El primero de ellos (Tab Info), muestra la información básica de la obra (título, fecha de estreno, duración, valoración, etiquetas y sinopsis) junto a dos botones que permitirán al usuario marcar (o desmarcar) dicha obra como favorita o pendiente. Por otro lado, el segundo tab (Tab Social) contiene los comentarios realizados por los usuarios y su valoración media, permitiendo al usuario otorgar su propia valoración (si no lo había hecho ya).
 * **Perfil de usuario**: permite consultar la información básica del usuario (nombre de usuario, dirección de correo electrónico y contraseña) y eliminar la cuenta del sistema.
 
-### Componentes de diseño
+#### Componentes de diseño
 
 En la aplicación se pretendían emplear dos componentes muy diferenciados. Por un lado, se quería emplear una **_Bottom Navigation Bar_** para que el usuario pudiese moverse entre las principales funcionalidades de la app. En este caso, se tendrían cuatro destinos: Explorar, Favoritos, Pendientes y Perfil de usuario.
 
 Por otro lado, se quería incluir también algo similar a una **_App Bar_** con la que indicar en todo momento el nombre de la sección en la que se encuentra el usuario. Este componente también tendría incrustado una herramienta de búsqueda por título y etiqueta.
 
-### Patrones
+#### Patrones
 
 En la interfaz diseñada se incluyeron los siguientes patrones:
 
@@ -107,13 +107,13 @@ En la interfaz diseñada se incluyeron los siguientes patrones:
 * **_Grid_ o Rejilla**: vista de cuadrícula, rejilla o _grid_ en la pantalla de “Explorar”. De nuevo, con el objetivo de mostrar una colección. Se decidió optar por este patrón en lugar de una lista ya que la vista de cuadrícula suele resultar más llamativa al usuario. Además, lo que interesa mostrar en esta pantalla es el póster (o cartel) y título de cada una de las obras, por lo que es una muy buena opción para resaltar estos elementos.
 * **_Tabs_**: empleadas para navegar entre la información (Tab Info) y los comentarios de una obra dentro de su vista de detalle (Tab Social).
 
-### Diagrama
+#### Diagrama
 
 Ignorando las pantallas de Inicio de sesión y Registro, el diagrama resultante de la propuesta inicial es el siguiente:
 
 ![Mapa de Navegación](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/initial_proposal/mapa_navegacion_inicial.png)
 
-##  Mock-UP
+###  Mock-UP
 
 El Mock-Up de la aplicación presentado en un inicio consiste en un prototipo interactivo realizado con la herramienta de Justinmind. En este [enlace](https://drive.google.com/file/d/12Tfz-K5kiAiWnUCHkIHOUEWBtA1l1GAm/view?usp=sharing) se puede acceder a la carpeta que contiene dicho prototipo. Para ejecutarlo es suficiente con abrir en un navegador el archivo _index.html_ una vez descargado y descomprimido el fichero enlazado.
 
@@ -125,19 +125,19 @@ Como resultado de combinar las dos pantallas anteriores se tiene lo siguiente:
 
 ![Pantalla Grande](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/initial_proposal/PantallaGrande.png)
 
-### Mock-UP + Navegación
+#### Mock-UP + Navegación
 
 En este apartado se muestra un diagrama que refleja cómo se realizaría la navegación entre las distintas pantallas presentadas en el Mock-Up. En él, las conexiones dibujadas en verde representan los cambios de pantalla, es decir, acciones realizadas sobre la interfaz que "cambian" al usuario de ubicación. El resto de colores representan acciones que afectan a la pantalla en la que se encuetra el usuario, como por ejemplo, añadir un comentario, eliminar una obra de favoritos, introducir una valoración, etc.
 
 ![MockUp + Navegación](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/initial_proposal/ASEE_GB01_Mockup_inicial.png)
 
-# Diseño de la Interfaz de Usuario - Trabajo desarrollado
+## Trabajo desarrollado
 
 Partiendo de los aspectos considerados inicialmente que han sido expuestos a lo largo de la sección anterior, a continuación se presenta el trabajo desarrollado relativo al diseño de la interfaz de usuario de la aplicación. Tras esto, se abordarán detalles más concretos de cómo ha sido la implementación.
 
-##  Mapa de Navegación
+### Mapa de navegación
 
-### Pantallas
+#### Pantallas
 
 Las pantallas que se han incluido en la aplicación son las siguientes. La mayor parte de ellas coinciden con las pantallas consideradas inicialmente, presentando prácticamente la misma información y llevando a cabo las mismas funciones. En este sentido, la presentación visual de la aplicación deseada y su navegación se han alcanzado satisfactoriamente.
 
@@ -151,13 +151,13 @@ Dichas pantallas son las siguientes:
 * **Detalle de obra**: esta pantalla cuenta con dos _tabs_. El primero de ellos (Tab Info), muestra la información básica de la obra (título, fecha de estreno, valoración global y valoración de usuarios de MovieCheck, etiquetas y sinopsis) junto a dos botones que permitirán al usuario marcar (o desmarcar) dicha obra como favorita o pendiente. Por otro lado, el segundo tab (Tab Social) contiene los comentarios realizados por los usuarios y su valoración media de MovieCheck, permitiendo al usuario otorgar su propia valoración (si no lo había hecho ya).
 * **Perfil de usuario**: permite consultar la información básica del usuario (nombre de usuario, dirección de correo electrónico y contraseña) y eliminar la cuenta del sistema. A través de esta pantalla se ha habilitado la opción de consultar información básica acerca de la app.
 
-### Componentes de diseño
+#### Componentes de diseño
 
 Se han empleado los dos componentes considerados desde un inicio. Por un lado, se tiene una **_Bottom Navigation Bar_** para que el usuario pueda moverse entre las principales funcionalidades de la app, siendo los destinos los siguientes: Explora, Favoritos, Pendientes y Perfil de usuario.
 
 Por otro lado, también se ha incluido una **_App Bar_** con la que indicar en todo momento el nombre de la sección en la que se encuentra el usuario.
 
-### Patrones
+#### Patrones
 
 Los patrones empleados coinciden exactamente con los propuestos anteriormente. A modo informativo, se vuelven a presentar a continuación:
 
@@ -166,13 +166,13 @@ Los patrones empleados coinciden exactamente con los propuestos anteriormente. A
 * **_Grid_ o Rejilla**: vista de cuadrícula, rejilla o _grid_ en la pantalla de “Explorar”. De nuevo, con el objetivo de mostrar una colección. Se decidió optar por este patrón en lugar de una lista ya que la vista de cuadrícula suele resultar más llamativa al usuario. Además, lo que interesa mostrar en esta pantalla es el póster (o cartel) y título de cada una de las obras, por lo que es una muy buena opción para resaltar estos elementos.
 * **_Tabs_**: empleadas para navegar entre la información (Tab Info) y los comentarios de una obra dentro de su vista de detalle (Tab Social).
 
-### Diagrama
+#### Diagrama
 
 El diagrama resultante no ha variado, puesto que, como ya se ha comentado, se ha desarrollado la aplicación de forma fiel a la idea que se tenía en mente y que se ha presentado en la sección anterior. Por ello, aquí se vuelve a incluir el mismo diagrama: 
 
 ![Mapa de Navegación](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/initial_proposal/mapa_navegacion_inicial.png)
 
-##  IU + Navegación
+###  IU + Navegación
 
 Anteriormente se presentó un Mock-Up de la aplicación para echar un primer vistazo a cómo sería su aspecto visual y la interacción con los distintos elementos de la IU permitiendo la navegación. En este caso no se incluye un nuevo Mock-Up, puesto que la aplicación ya está disponible en GitHub para su acceso. Es por ello que, a continuación, únicamente se incluye el diagrama que refleja cómo se realiza la navegación entre las distintas pantallas implementadas en la aplicación. 
 
@@ -180,7 +180,7 @@ Anteriormente se presentó un Mock-Up de la aplicación para echar un primer vis
 
 # Implementación
 
-En esta sección se describen las decisiones tomadas para la implemenación de la aplicación, cómo ha sido el proceso y cuál ha sido su resultado. De forma adicional, se presentan posibles ampliaciones se ven con buenos ojos en vista a un futuro.
+En esta sección se describen las decisiones tomadas para la implemenación de la aplicación, cómo ha sido el proceso y cuál ha sido su resultado. De forma adicional, se presentan posibles ampliaciones que se ven con buenos ojos en vista a un futuro.
 
 ## Decisiones tomadas
 
@@ -505,24 +505,15 @@ Además dentro del adapter se creará un método onBindViewHolder donde se defin
 
 Finalmente en los fragmentos FavoritesFrament y PendingsFragment dentro del método onCreateView se realizará una llamada al layout del RecyclerView para crear la lista de películas, y otra llamada al adaptador anterior para mostrar los elementos sobre la RecyclerView.
 
+# Refactorización
 
-## Futuras ampliaciones
-
-Finalizada la implementación de la aplicación, se han considerado algunas ideas de interés que podrían ser llevadas a cabo en un futuro. Entre ellas destacan las siguientes:
-
-* Volcar la vista de detalle de las obras a un fragmento para poder implementar una interfaz de usuario que se adapte al tamaño de la pantalla del dispositivo en el que se ejecuta la aplicación. Esta idea fue comentada en la propuesta inicial, pero no se ha implementado puesto que ha quedado fuera de los casos de uso definidos.
-* Traer de la API una mayor cantidad de obras audiovisuales, aumentando así el catálogo que puede explorar el usuario. Además, sería idónea mostrar la información de las películas en base a peticiones a la API constantemente. Esto permitiría que en caso de modificación de algún atributo de la película, los cambios se reflejarían automáticamente en la aplicación.
-* Como ya se ha indicado en la organización del contenido, la aplicación soporta inglés, español, portugués y francés. Sin embargo, esto solo se aplica a las cadenas que han sido incluidas en la aplicación por parte de los integrantes del grupo, ya que la información textual de las películas es devuelta por la API en español. Sería una gran mejora el poder adaptar esa inforación al idioma del sistema siempre que fuese posible.
-
-# Diseño Arquitectónico
-
-En este apartado se aborda el estado final del proyecto tras realizar la refactorización del código. Así, en los siguientes subapartados se van a tratar temas como la decisiones tomadas tras recibir la retroalimentación de la entrega de seguimiento, los componentes que constituyen el producto desarrollado, qué patrones arquitectónicos se han incluido y cómo se ha logrado su interacción. Finalmente, se proprociona también un resumen de las carcaterísticas principales con las que cuenta la aplicación desarrollada y cómo ha sido la experiencia de los integrantes del equipo una vez finalizado todo el proceso.
+En este apartado se aborda el estado final del proyecto tras realizar una refactorización del código. Así, en los siguientes subapartados se van a tratar los componentes que constituyen el producto una vez refactorizado, qué patrones arquitectónicos se han incluido y cómo se ha logrado su interacción. Finalmente, se proprociona también un resumen de las carcaterísticas principales con las que cuenta la aplicación desarrollada.
 
 Adicionalmente, en el apartado de [Implementación](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/wiki/Proyecto-GPS-&-ASEE#implementaci%C3%B3n-1) se aborda con más detalle cómo ha sido el trabajo con los patrones arquitectónicos introducidos.
 
 ##  Decisiones tomadas
 
-Respecto a la retroalimentación obtenida por parte del profesorado de la asignatura de ASEE en cuanto a la entrega de seguimiento, se puede afirmar que se obtuvieron muy buenos resultados a todos los niveles (descripción de la idea, análisis, diseño, implementación y documentación). Como único inconveninete, se comentó que la organización del código en paquetes no quedaba del todo clara. Por ello, en el siguiente subapartado se aborda la organización final del código que se tiene tras las refactorización.
+Debido a que la organización del código en paquetes no quedaba del todo clara, se ha decidido modificarla. Por ello, en el siguiente subapartado se aborda la organización final del código que se tiene tras las refactorización.
 
 ### Nueva organización del contenido
 
@@ -597,34 +588,6 @@ De forma breve, a continuación se listan las principales carcaterísticas de la
 * La aplicación se adapta al tema con el que se esté utilizando el dispositivo, pudiendo oscilar entre tema claro y tema oscuro.
 * La aplicación se puede adaptar al idioma del sistema siempre que sea español, inglés, francés o portugués.
 
-## Reflexión sobre el trabajo realizado
-
-Finalizado el proyecto, el equipo tiene muy buenas sensaciones del trabajo que se ha realizado, principalmente debido a que la idea de aplicación propuesta desde un inicio ha sido llevada a la realidad de una forma fiel y, sobre todo, satisfactoria, ya que se ha obtenido como resultado un producto que cumple con las condiciones y requisitos de partida.
-
-Ante todo, destacar el aprendizaje que se ha obtenido tras todo el proceso, ya que no solo se ha aprendido a cómo trabajar con el framework de Android y sus fundamentos, sino que también se han adquirido nuevas competencias relativas al trabajo con lenguajes de marcado, como XML, y lenguajes de programación como Java. En este último caso, los integrantes del equipo ya contaban con conocimientos previos del lenguaje, pero nunca se había trabajado con este dentro de un framework. Así, se ha obtenido una nueva visión de cómo aplicar todo lo aprendido de un lenguaje en nuevos entornos, observando al mismo tiempo lo que implica trabajar con herramientas dedicadas que establecen un flujo de trabajo distinto a lo que se había visto en anteriores asignaturas del grado.
-
-En resumen, a pesar de quedar pendientes ciertas ampliaciones que se han tenido en cuenta ([Futuras ampliaciones](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/wiki/Proyecto-GPS-&-ASEE#futuras-ampliaciones)), se considera que el trabajo desarrollado ha sido, en líneas generales, muy bueno y que el aprendizaje obtenido resultará de gran utilidad en el futuro próximo, ya sea en el ámbito educativo o laboral.
-
-# Gestión del entorno
-
-Como ya se ha comentado en apartados anteriores, la configuración del seguimiento de la planificación se ha realizado con la herramienta Jira y la implementación del proyecto con el entorno de desarrollo Android Studio. No obstante, para coordinar la gestión de la configuración, es decir, el código fuente que desarrolla el equipo, y para garantizar una gestión eficaz de la integración continua, es decir, asegurar que el código que se está generando es correcto y funciona adecuadamente, se ha trabajado con Git. En los siguientes subapartados se aportan más matices acerca de su uso.
-
-##  Gestión de la configuración
-
-La gestión de la configuración, que ha constituido el seguimiento del desarrollo del código fuente del proyecto, ha sido realizada con Git. Este ha permitido coordinar el trabajo entre los integrantes del grupo siguiendo un acuerdo o flujo de trabajo (_workflow_) denominado **_Gitflow_**.
-
-Este flujo de trabajo, constituyendo uno de los _workflows_ más extendidos, se basa en un estricto modelo de ramas que define los roles asignados a cada una de ellas y que establece cuándo y cómo se debe trabajar. Concretamente, las bases se sientan alrededor de dos grandes ramas cuyo tiempo de vida es infinito, ramas "master" y "develop". A partir de ellas se pueden crear ramas de apoyo, como aquellas empleadas para el desarrollo de nuevas funcionalidades (ramas "feature" o, en el ámbito de este proyecto, ramas "CUXX" para los casos de uso), el arreglo de errores (ramas "hotfix") y la preparación de nuevas versiones (ramas "release").
-
-En el caso de este proyecto, se ha comenzado creando desde un inicio, tras contar con la versión base del proyecto en la rama "master", la rama "develop". Partiendo de esta última rama se han creado al mismo tiempo las dieciséis ramas correspondientes a cada uno de los casos de uso ya presentados.
-
-De esta forma, el código necesario para alcanzar la funcionalidad requerida por un caso de uso ha sido desarrollado en su rama correspondiente. Por ejemplo, el caso de uso CU01 ha sido desarrollado en la rama "CU01". Para obtener una visión más detallada de cómo ha sido el trabajo con estas ramas de "CUXX", se recomienda revisar los informes aportados por los cuatro miembros del equipo de trabajo en la sección [Progreso del proyecto](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/wiki/Proyecto-GPS-&-ASEE#progreso-del-proyecto).
-
-##  Integración Continua
-
-Para garantizar el correcto funcionamiento del código que se ha ido desarrollando, siguiendo el flujo de trabajo ya presentado, se ha empleado la rama "develop" para ir volcando sobre ella los casos de uso una vez han sido implementados. Es decir, la idea básica es desarrollar un caso de uso en su rama correspondiente y, una vez implementado y probado, llevarlo a "develop". Al realizar este último movimiento se debe comprobar de nuevo que el nuevo código funciona adecuadamente antes de publicar los cambios en la rama "develop" remota. Esto, en términos generales, se consigue con un _merge_ triangular en el que se trae a la rama del caso de uso el código de "develop", para, una vez comprobado su fucionamiento, llevarlo de nuevo a "develop".
-
-De nuevo, al igual que en el caso de la gestión de la configuración, se recomienda revisar los informes de cada uno de los miembros en la sección [Progreso del proyecto](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/wiki/Proyecto-GPS-&-ASEE#progreso-del-proyecto) para ver de forma más detallada cómo ha sido abordada esta integración continua junto a las GitHub Actions.
-
 # Implementación
 
 En este apartado se aborda con mayor nivel de detalle la implementación de los patrones arquitectónicos introducidos en el apartado de [Diseño Arquitectónico](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/wiki/Proyecto-GPS-&-ASEE#dise%C3%B1o-arquitect%C3%B3nico).
@@ -695,7 +658,7 @@ Concretamente, primero se mostrará todo el trabajo realizado en cuanto a la **G
 
 ##  Pruebas
 
-Tal y como se ha indicado ya, en este primer apartado se va a tratar la **Gestión de pruebas software**. Entrando un poco más en detalle, se va detallar en primer lugar cómo se han implementado dichas pruebas, es decir, qué tipos de pruebas se han realizado, qué herramientas se han empleado, cómo se han configurado dichas herramientas, cómo ha sido el flujo de trabajo y qué tareas, en definitiva, han sido completadas.
+Tal y como se ha indicado ya, en este primer apartado se va a tratar la **Gestión de pruebas software**. Entrando un poco más en detalle, se va a especificar en primer lugar cómo se han implementado dichas pruebas, es decir, qué tipos de pruebas se han realizado, qué herramientas se han empleado, cómo se han configurado dichas herramientas, cómo ha sido el flujo de trabajo y qué tareas, en definitiva, han sido completadas.
 
 En segundo y último lugar, se abordarán los resultados arrojados por dichas pruebas, su interpretación y, en caso de ser necesario, el arreglo de errores.
 
@@ -728,13 +691,6 @@ Algunas de las anotaciones más utilizadas son las siguientes:
 Funciones de comprobación:
 **assertEquals(param_01, param_02):** Este método se encarga de comprobar que el parámetro número 1 es igual al parámetro número 2, en caso de no ser iguales saltará un error y el test será fallido, en caso contrario el test será correcto.
 **assertNotEquals(param_01, param_02):** Este método funciona de forma inversa al anterior, es decir, comprueba que el parámetro número 1 es diferente del parámetro número 2,  de tal forma que si esto ocurre el test será correcto, y en caso contrario este mismo fallará.
-
-Dentro de Android Studio se han añadido algunas dependencias para la utilización de las herramientas de la librería:
-
-testImplementation 'junit:junit:4.13.2'
-testImplementation 'androidx.test:core-ktx:1.5.0'
-testImplementation 'androidx.test.ext:junit-ktx:1.1.4'
-androidTestImplementation 'androidx.test.ext:junit:1.1.4'
 
 Tras la agregación de las dependencias dentro del build.gradle del proyecto se utilizarán las etiquetas y funciones descritas anteriormente para la verificación de los bloques de código de cada uno de los casos de uso.
 Los métodos etiquetados con @Before se encargarán de iniciar las variables utilizadas en las clases de prueba.
@@ -772,14 +728,6 @@ testImplementation 'org.robolectric:robolectric:4.4'
 
 Dentro de los test unitarios se ha utilizado Robolectric para la ejecución de los test donde se han realizado mocks.
 
-##### Consideraciones adicionales
-
-A medida que se ha ido completando el desarrollo de los test unitarios se ha llegado a la problemática de que algunos de los casos de uso hacían uso de las mismas clases y sus métodos para su funcionamiento.
-Se ha llegado a una decisión en común entre los integrantes del equipo donde se ha determinado que aquellos casos de uso que utilicen las mismas clases distribuyan los métodos para la comprobación y verificación de los mismos. SIendo los siguiente casos de uso los que han seguido esta decisión:
-
-Los casos de uso CU01 y CU04 comparten algunos de los métodos de la clase User.
-Los casos de uso CU03 y CU12 comparten algunos de los métodos de la clase Comments.
-
 #### Pruebas funcionales
 
 Las pruebas **funcionales** son las pruebas que proporcionan una gran fiabilidad debido a que revisan las funcionalidades ofrecidas por la aplicación sin preocuparse de la estructura de los módulos que proporcionan dicha funcionalidad. Estas pruebas también son llamadas de **caja negra** y, por lo general, comprueban que a partir de una entrada, la aplicación produce una salida específica.
@@ -806,10 +754,6 @@ Esta herramienta funciona básicamente en tres bloques:
 * **_ViewActions_**, que permite ejecutar acciones sobre los elementos de la vista.
 * **_ViewAssertions_**, que comprueba que la vista responde con el comportamiento esperado.
 
-Dentro de _Android Studio_ se han añadido las siguientes dependencias:
-androidTestImplementation 'androidx.test.espresso:espresso-contrib:3.5.0'
-androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.0'
-
 Tras agregar las dependencias en build.gradle, los test de _Espresso_ se podrán ejecutar sin ningún problema utilizando las funciones descritas anteriormentes.
 
 ##### Consideraciones adicionales
@@ -817,62 +761,6 @@ Tras agregar las dependencias en build.gradle, los test de _Espresso_ se podrán
 Para el caso de uso **CU08** no se ha desarrollado ningún test funcional debido a que no representa ningún cambio en el funcionamiento de la interfaz de usuario.
 
 En todos las pruebas funcionales se inicia el test creando un usuario y se finaliza eliminando la cuenta para evitar así problemas con el Inicio de sesión automático que ha sido implementado en la aplicación.
-
-#### Flujo de trabajo
-
-Partiendo del trabajo realizado con Jira que se ha presentado en el apartado de [**Gestión de pruebas software - Trabajo con Jira**](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/wiki/Proyecto-GPS-&-ASEE#gesti%C3%B3n-de-pruebas-software---trabajo-con-jira), el flujo de trabajo seguido es similar al que ya se presentó con las implementaciones de los casos de uso.
-
-Así, en los siguientes subapartados se aborda paso a paso cómo han trabajado los integrantes del grupo.
-
-##### Creación de ramas
-
-Una vez realizada en Jira la redistribución de los responsables de completar las tareas de “**IMP - Test Components**” y “**TEST - Test and Evaluate**”, y después de poner de nuevo las tareas de “**INT - Integrate Each Subsystem**” e “**INT - Integrate the System**” como “Por Hacer”, se ha comenzando creando en el repositorio remoto las ramas necesarias para los test de cada uno de los casos de uso.
-
-De este modo, el responsable de informar cada caso de uso ha creado una rama **Test_CUXX** desde “develop”. Por ejemplo, para el CU01, el Sr Blanco ha creado la rama Test_CU01 y la ha colgado de “develop”. En esta rama trabajará primero el integrante responsable de implementar el test unitario del caso de uso (responsable de la tarea “**IMP - Test Components**”). Realizado dicho trabajo, en segundo lugar trabajará sobre la rama el responsable de implementar el test funcional correspondiente (responsable de la tarea “**TEST - Test and Evaluate**”). Finalmente, sobre la rama actuará el miembro encargado de realizar la integración (responsable de “**INT - Integrate Each Subsystem**”). 
-
-[Creación de las ramas](https://drive.google.com/file/d/1vDGF4AWr5pxfuYbrtCIXScdw0vOZvdEs/view?usp=share_link)
-
-##### Implementación de pruebas
-
-Como ya se ha indicado, en cada rama se deben implementar dos tipos de pruebas o test, test unitarios y test funcionales. 
-
-En primer lugar, el integrante encargado de implementar el test unitario ha hecho un _checkout_ de la rama de test correspondiente al caso de uso en cuestión. Una vez sobre la rama, en local, se ha marcado la tarea “**IMP - Test Components**” como “En Progreso” a través del conector de Jira en _Andorid Studio_, se ha implementado dicho test y se ha comprobado su correcto funcionamiento. Hecho lo anterior, se ha realizado el _commit_ sobre la rama local y el _push_ para publicar los cambios en la rama remota, anotando en Jira la tarea como “Hecha” y registrando su trabajo. De esta forma ya quedan disponibles los cambios realizados para el integrante encargado de realizar el test funcional.
-
-En segundo lugar, actualizado el proyecto, el responsable del test funcional ha hecho un _checkout_ de la rama del caso de uso en cuestión. En este punto, ya dispone del test unitario implementado anteriormente por otro de los integrantes. Así, el siguiente paso ha sido marcar la tarea “**TEST - Test and Evaluate**” como “En Progreso” y pasar a implementar el test funcional. De este modo, una vez comprobado que el test es correcto y todo funciona según lo esperado, se ha vuelto a hacer el _commit_ y el _push_ pertinentes, poniendo la tarea en Jira como “Hecha” y registrando el trabajo.
-
-Tras todo este proceso, la rama de test del caso de uso debe tener ya en el repositorio remoto los dos tipos de pruebas implementadas, a la espera de que el miembro responsable de la integración realice su trabajo. Este trabajo es comentado en el siguiente subapartado.
-
-##### Integración de ramas
-
-Implementados los test pertinentes, el miembro del grupo encargado de realizar la tarea “**IMP - Integrate Each Subsystem**” ha actualizado el proyecto y ha hecho un _checkout_ de la rama de test correspondiente al caso de uso a entregar, poniendo, además, la tarea como “En Progreso” desde el conector de Jira.
-
-Hecho lo anterior, el responsable de la tarea ha realizado un _merge_ con “develop”, incorporando todas las modificaciones realizadas sobre dicha rama.
-
-* Como apunte, la tarea de integración del subsistema para el CU01 no ha podido llevarse a cabo, ya que no se habían realizado todavía cambios sobre “develop”.
-
-Realizado el _merge_, se ha probado de nuevo el correcto funcionamiento de los test. Tras esto, se ha hecho un _push_ sobre la rama de test del caso de uso y se ha marcado la tarea en Jira como “Hecha”.
-
-Finalizado lo anterior, el responsable de la tarea “**INT - Integrate the System**” ha actualizado el proyecto y ha hecho un _checkout_ de “develop”, poniendo la tarea como “En Progreso” desde el conector de Jira. Desde esta rama, en local, ha hecho un _merge_ con la rama de test del caso de uso que acaba de ser integrado. De nuevo, una vez probado que el comportamiento es el adecuado, se ha hecho el _push_ para publicar los cambios, poniendo también la tarea como “Hecha” en Jira.
-
-Comentar también que la dinámica del grupo ha sido llevar a cabo este flujo de trabajo sobre 4 casos de uso a la vez, de forma que se pudiese trabajar de forma paralela. Esto se puede apreciar en los siguientes diagramas de ejemplificación.
-
-[Primer subconjunto](https://drive.google.com/file/d/1jhyjDtW-mbPHHw8uexrJudsl7SfDvwBz/view?usp=share_link)
-
-[Segundo subconjunto](https://drive.google.com/file/d/11yvRmvh7-o7aoECYe_FlEWsFwx_zhox1/view?usp=share_link)
-
-[Tercer subconjunto](https://drive.google.com/file/d/1jKGLR2JeJBLOWTYZEXMwibVuprmrHEJL/view?usp=share_link)
-
-[Cuarto subconjunto](https://drive.google.com/file/d/1FF_aA3fwkI8SmmmKB-iabRkh7gkhWPrS/view?usp=share_link)
-
-##### Configuración de GitHub Actions e Integración final
-
-Una vez realizadas las integraciones y disponer de todos los test en “develop”, se ha procedido, antes de realizar la integración final con “master”, a configurar la GitHub Action que permita ejecutar de forma automática los test unitarios implementados al hacer un _push_ sobre la rama “master”.
-
-Para lo anterior, el Sr Naranja ha creado un nuevo workflow al que se le ha llamado **Android CI Test** (fichero **android_test.xml**). El _commit_ asociado a la creación de este fichero es el que tiene como identificador “**9d83d9b**”. En resumen, esta acción se encarga de ejecutar los test unitarios (comando ./glidew testDebug) cada vez que se haga un _push_ en “master”.
-
-Configurada la Action, el propio Sr Naranja se ha encargado de realizar la integración final. Para ello, primero ha realizado un _checkout_ de la rama “develop” y ha hecho un _merge_ con “master”. Una vez comprobado que el funcionamiento es el esperado, se ha hecho un _push_ sobre “develop”. Por último, se ha hecho un _checkout_ de “master” y se ha realizado un _merge_ con “develop”. De nuevo, probado el funcionamiento, se ha hecho un _push_ sobre la rama, resultando en la ejecución automática de las dos GitHub Actions definidas, Android CI (android.yml) para la compilación, y Android CI Test (android_test.yml) para la ejecución de test automáticos. Ambas con resultados satisfactorios.
-
-Se ha realizado un _merge_ triangular para la integración final ya que se habían subido imágenes a la carpeta “wiki_images” en “master” para poder insertar gráficos en la Wiki. Por ello, como la subida de imágenes supone la realización de _commits_ sobre la rama, se ha visto conveniente el _merge_ triangular mencionado.
 
 ###  Arreglo de errores
 
@@ -883,22 +771,5 @@ Por ello, la ejecución de los test no ha llevado al equipo a tener que solventa
 ##  Análisis del código
 
 Por último, en relación con la calidad del software, se ha realizado un análisis de la calidad del código para encontrar posibles problemas que afecten a la aplicación desarrollada. Así, en primer lugar se presenta la herramienta utilizada para realizar dicho análisis y cómo ha sido configurada y, en segundo lugar, se abordan los problemas solventadas en función del trabajo que ha realizado cada uno de los integrantes del grupo.
-
-###  Análisis de la calidad del código
-
-Para llevar a cabo el análisis de la calidad del código se ha recurrido a la herramienta SonarCloud. Así, partiendo de la última versión del proyecto (una vez incorporados todos los test) se han llevado a cabo los siguientes pasos:
-
-* Cada uno de los integrantes del grupo ha integrado SonarCloud con GitHub a través de sus credenciales. Acto seguido, haciendo uso del plan gratuito que ofrece la herramienta, se ha importado la información de la organización sobre la que se ha estado trabajando, **UniExtremadura**. Por último, se ha configurado el proyecto pertinente, **proyecto-gps-asee-2022-23-gb01 (ProyectoASEE)**, seleccionándolo a partir de la lista de repositorios cargados de la organización.
-* Para finalizar con la anterior integración, entre todos los integrantes del grupo, durante la correspondiente sesión práctica de laboratorio, se configuró una GitHub Action que realice el análisis del código de forma automática. Para ello, desde _SonarCloud -> Administration -> Analysis method_ se han seguido las instrucciones indicadas para alcanzar este objetivo. Concretamente, se ha modificado el fichero build.gradle y la GitHub Action ya existente que se utilizaba para la compilación automática de la aplicación. De esto se ha encargado el Sr Naranja, aunque como ya se ha indicado, todos los integrantes estaban presentes durante el proceso, ya que solo podía ser llevado a cabo por una persona. Adicionalmente, el Sr Blanco ha desactivado la opción de Análisis automático que venía por defecto en SonarCloud.
-* Realizado lo anterior, se ha ejecutado de forma automática el primer análisis de la calidad del código. Este primer análisis, con identificador **42b3972a** se puede ver en SonarCloud en la pestaña Overview.
-* A partir de este punto, cada uno de los integrantes del grupo ha trabajado con dos de las incidencias encontradas.
-
-Cabe destacar que al principio del anterior proceso, por problemas con los permisos, se hicieron dos _fork_ sobre el repositorio asigando al grupo, uno por el Sr Blanco y otro por el Sr Naranja, aunque este último no era necesario. No obstante, dichos _fork_ no han resultado de utilidad ya que se solventó el problema con los permisos durante la propia sesión de laboratorio y se pudo trabajar directamente con el repositorio ofrecido por la organización.
-
-###  Problemas solventados
-
-Integrado SonarCloud y el repositorio de GitHub con el que se ha trabajado, cada uno de los integrantes del grupo se ha hecho cargo de dos incidencias sobre las que actuar. Para la resolución de dichas incidencias en el grupo se ha llegado a un acuerdo para crear nuevas ramas dentro del repositorio. Cada una de ellas dedicadas a la resolucón de una incidencia concreta. Por ejemplo, la primera incidencia resuelta por el Sr Blanco se ha realizado en la rama _SrBlanco-Issue1_. Así, una vez resueltas las incidencias se han ido integrando las ramas con "develop". Finalizado el trabajo, se ha hecho una integración final con "master", momento en el que se ha lanzado la GitHub Action configurada para la compilación y análisis del código.
-
-**IMPORTANTE**: en estos apartados relativos al análisis del código se ha descrito de forma breve el trabajo que se ha realizado. Para tener una visión más detallada del trabajo de cada uno de los integrantes del grupo, a través del Aula Virtual de la asignatura cada uno de dichos integrantes ha entregado un informe personal en el que se ha detallado qué se ha hecho.
 
 ***
