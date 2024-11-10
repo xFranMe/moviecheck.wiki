@@ -1,4 +1,4 @@
-En esta página se describen las decisiones tomadas para la implemenación de la aplicación, cómo ha sido el proceso y cuál ha sido su resultado _**antes de la refactorización del código**_.
+En esta página se describen las decisiones tomadas para la implemenación de la aplicación, cómo ha sido el proceso y cuál ha sido su resultado _**antes de la refactorización del código**_. Se recomienda visitar las páginas [Refactorización](https://github.com/xFranMe/moviecheck/wiki/5-%E2%80%90-Refactorizaci%C3%B3n) y  
 
 # Decisiones tomadas
 
