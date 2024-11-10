@@ -1,4 +1,4 @@
-En esta página se describen las decisiones tomadas para la implemenación de la aplicación, cómo ha sido el proceso y cuál ha sido su resultado.
+En esta página se describen las decisiones tomadas para la implemenación de la aplicación, cómo ha sido el proceso y cuál ha sido su resultado _**antes de la refactorización del código**_.
 
 # Decisiones tomadas
 
