@@ -1,16 +1,10 @@
-En este apartado se abordan los aspectos más importantes relacionados con la **Gestión de la calidad del software**. 
-
-Concretamente, primero se mostrará todo el trabajo realizado en cuanto a la **Gestión de pruebas software**, como las herramientas empleadas, el flujo de trabajo y las tareas que han sido realizadas. Tras esto, se abordará el **análisis del código** que ha sido efectuado, qué problemas se han encontrado, cuáles se han solventado y cómo se ha conseguido.
-
-#  Pruebas
-
-Tal y como se ha indicado ya, en este primer apartado se va a tratar la **Gestión de pruebas software**. Entrando un poco más en detalle, se va a especificar en primer lugar cómo se han implementado dichas pruebas, es decir, qué tipos de pruebas se han realizado, qué herramientas se han empleado, cómo se han configurado dichas herramientas, cómo ha sido el flujo de trabajo y qué tareas, en definitiva, han sido completadas.
+En este apartado se va a tratar la **Gestión de pruebas software**. Entrando un poco más en detalle, se va a especificar en primer lugar cómo se han implementado dichas pruebas, es decir, qué tipos de pruebas se han realizado, qué herramientas se han empleado, cómo se han configurado dichas herramientas, cómo ha sido el flujo de trabajo y qué tareas, en definitiva, han sido completadas.
 
 En segundo y último lugar, se abordarán los resultados arrojados por dichas pruebas, su interpretación y, en caso de ser necesario, el arreglo de errores.
 
-##  Pruebas implementadas
+#  Pruebas implementadas
 
-### Pruebas unitarias
+## Pruebas unitarias
 
 Las pruebas unitarias son una serie de test cuya funcionalidad principal es la comprobación y verificación del funcionamiento de bloques de código pertenecientes a un proyecto software.
 
@@ -24,7 +18,7 @@ En concreto se han utilizado cuatro librerías: **JUnit, Mock Web Server, Mockit
 
 En los posteriores apartados se describirán de forma breve cada una de las herramientas de forma individual, las dependencias necesarias que han sido añadidas dentro del proyecto de Android Studio para el trabajo con estas y el uso que se ha hecho de las mismas para la verificación del código perteneciente a cada caso de uso.
 
-#### JUnit
+### JUnit
 
 JUnit es un Framework de código abierto utilizado para automatizar pruebas unitarias dentro del lenguaje de Java.
 El FrameWork proporciona un conjunto de clases, métodos y herramientas que permite al usuario facilitar y automatizar las unidades de prueba de un código software.
@@ -42,7 +36,7 @@ Tras la agregación de las dependencias dentro del build.gradle del proyecto se 
 Los métodos etiquetados con @Before se encargarán de iniciar las variables utilizadas en las clases de prueba.
 Los métodos etiquetados con @Test se encargarán de comprobar los métodos de cada uno de los casos de uso utilizando las funciones de comprobación de JUnit que indicarán la validez del código tras el éxito o error de los mismos.
 
-#### Mock Web Server
+### Mock Web Server
 
 Mock Web Server es una librería  creada por Square que permite comprobar el correcto funcionamiento de aquellos métodos encargados de realizar llamadas HTTP y HTTPS.
 En concreto dicha librería permite especificar que respuestas debe devolver una solicitud y posteriormente verificar si esta es la esperada o no.
@@ -54,7 +48,7 @@ testImplementation("com.squareup.okhttp3:mockwebserver:4.2.1")
 Esta librería ha sido utilizada para verificar el correcto funcionamiento del caso de uso CU08 - Obtener datos procedentes desde una API remota.
 Para ello se ha creado una llamada a la API remota a través de los métodos de la interfaz FilmsAPI donde se especificará la salida que debe ser recibida y se comprobará que ésta es correcta para la verificación de los métodos.
 
-#### Mockito
+### Mockito
 
 Mockito es un FrameWork de pruebas para Java de código abierto utilizado para probar las interacciones específicas entre un componente y sus dependencias dentro de la aplicación.
 
@@ -65,7 +59,7 @@ testImplementation 'org.mockito:mockito-core:3.3.3'
 
 Dentro de los test unitarios se ha utilizado la etiqueta @Mock para mockear el contexto de la aplicación para la verificación de los métodos que hacían uso de ello.
 
-#### Robolectric 
+### Robolectric 
 
 Robolectric es un Framework utilizado dentro de la industria de Android, que permite ejecutar unidades de test en un entorno simulado dentro de una JVM, liberando costes de ejecución y las posibles irregularidades de un emulador.
 
@@ -74,7 +68,7 @@ testImplementation 'org.robolectric:robolectric:4.4'
 
 Dentro de los test unitarios se ha utilizado Robolectric para la ejecución de los test donde se han realizado mocks.
 
-### Pruebas funcionales
+## Pruebas funcionales
 
 Las pruebas **funcionales** son las pruebas que proporcionan una gran fiabilidad debido a que revisan las funcionalidades ofrecidas por la aplicación sin preocuparse de la estructura de los módulos que proporcionan dicha funcionalidad. Estas pruebas también son llamadas de **caja negra** y, por lo general, comprueban que a partir de una entrada, la aplicación produce una salida específica.
 
@@ -84,7 +78,7 @@ Dichas pruebas pueden ser manuales o automatizarse con herramientas. En este cas
 
 En el siguiente apartado se describirá de forma breve _Espresso_, las dependencias necesarias que se han añadido en el proyecto y el uso de esta herramienta para la verificación de la interfaz de usuario de la aplicación en cada caso de uso.
 
-#### Espresso
+### Espresso
 
 **_Espresso_** es un framework de testeo para Android creado por Google, que permite crear pruebas de interfaz de usuario y sincroniza automáticamente las acciones de los test con la interfaz de usuario de la aplicación. 
 
@@ -102,13 +96,13 @@ Esta herramienta funciona básicamente en tres bloques:
 
 Tras agregar las dependencias en build.gradle, los test de _Espresso_ se podrán ejecutar sin ningún problema utilizando las funciones descritas anteriormentes.
 
-#### Consideraciones adicionales
+### Consideraciones adicionales
 
 Para el caso de uso **CU08** no se ha desarrollado ningún test funcional debido a que no representa ningún cambio en el funcionamiento de la interfaz de usuario.
 
 En todos las pruebas funcionales se inicia el test creando un usuario y se finaliza eliminando la cuenta para evitar así problemas con el Inicio de sesión automático que ha sido implementado en la aplicación.
 
-## Arreglo de errores
+# Arreglo de errores
 
 Una vez realizados los test, su ejecución ha revelado resultados muy satisfactorios, ya que estos han sido completados sin problema. De esto se infiere que la implementación de los casos de uso ha logrado un producto final que cumple con el comportamiento esperado por los desarrolladores.
 
