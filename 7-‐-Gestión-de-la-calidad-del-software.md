@@ -112,8 +112,4 @@ En todos las pruebas funcionales se inicia el test creando un usuario y se final
 
 Una vez realizados los test, su ejecución ha revelado resultados muy satisfactorios, ya que estos han sido completados sin problema. De esto se infiere que la implementación de los casos de uso ha logrado un producto final que cumple con el comportamiento esperado por los desarrolladores.
 
-Por ello, la ejecución de los test no ha llevado al equipo a tener que solventar o arreglar errores, por lo que no se proporciona información sobre ello en este apartado.
-
-# Análisis del código
-
-Por último, en relación con la calidad del software, se ha realizado un análisis de la calidad del código para encontrar posibles problemas que afecten a la aplicación desarrollada. Así, en primer lugar se presenta la herramienta utilizada para realizar dicho análisis y cómo ha sido configurada y, en segundo lugar, se abordan los problemas solventadas en función del trabajo que ha realizado cada uno de los integrantes del grupo.
+Por ello, la ejecución de los test no ha llevado a tener que solventar o arreglar errores, por lo que no se proporciona información sobre ello en este apartado.
