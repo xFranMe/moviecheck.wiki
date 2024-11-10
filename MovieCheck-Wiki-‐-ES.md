@@ -76,7 +76,7 @@ Por su parte, los requisitos no funcionales definidos se engloban en los siguien
 
 # Diseño de la Interfaz de Usuario - Propuesta Inicial
 
-En este apartado se proporciona un primer vistazo a la organización y al posible diseño de las pantallas de la aplicación a desarrollar que se ha considerado como propuesta inicial.
+En este apartado se proporciona un vistazo a la propuesta inicial para la organización y el diseño de las pantallas de la aplicación.
 
 ##  Mapa de Navegación
 
@@ -133,7 +133,7 @@ En este apartado se muestra un diagrama que refleja cómo se realizaría la nave
 
 # Diseño de la Interfaz de Usuario - Trabajo desarrollado
 
-Partiendo de los aspectos considerados inicialmente que han sido expuestos a lo largo de la sección anterior y teniendo en cuenta la retroalimentación recibida por parte del profesorado de las asignaturas, a continuación se presenta el trabajo desarrollado relativo al diseño de la interfaz de usuario de la aplicación. Tras esto, se abordarán detalles más concretos de cómo ha sido la implementación.
+Partiendo de los aspectos considerados inicialmente que han sido expuestos a lo largo de la sección anterior, a continuación se presenta el trabajo desarrollado relativo al diseño de la interfaz de usuario de la aplicación. Tras esto, se abordarán detalles más concretos de cómo ha sido la implementación.
 
 ##  Mapa de Navegación
 
