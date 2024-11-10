@@ -74,7 +74,7 @@ Por su parte, los requisitos no funcionales definidos se engloban en los siguien
 
 # Diseño de la Interfaz de Usuario
 
-##Propuesta inicial
+## Propuesta inicial
 
 En este apartado se proporciona un vistazo a la propuesta inicial para la organización y el diseño de las pantallas de la aplicación.
 
