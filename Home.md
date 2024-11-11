@@ -6,4 +6,6 @@ Por el momento, esta documentación solo está disponible en español.
 
 # Organización del contenido
 
-El contenido de esta wiki se ha dividido y organizado en las siguientes páginas para mejorar la navegación y comprensión del proceso mencionado.
+El contenido de esta wiki se ha dividido y organizado en las siguientes páginas para mejorar la navegación y comprensión del proceso mencionado:
+
+* [1 - Propuesta inicial](https://github.com/xFranMe/moviecheck/wiki/1-%E2%80%90-Propuesta-inicial): a
