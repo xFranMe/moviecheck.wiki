@@ -147,7 +147,7 @@ Dicha clase será de tipo abstracta y seguirá el patrón de diseño Singleton, 
 
 Además de ello se deberán definir una clase de tipo abstracta por cada patrón DAO definido en la aplicación, estas funciones permitirán utilizar las operaciones DAO que se definan sobre cada una de las entidades de la aplicación.
 
-Como se mencionó anteriormente un [DAO ](https://developer.android.com/training/data-storage/room/accessing-data?hl=es-419)es una interfaz donde se definen las diferentes operaciones que se realizarán sobre la base de datos.
+Como se mencionó anteriormente un [DAO](https://developer.android.com/training/data-storage/room/accessing-data?hl=es-419)es una interfaz donde se definen las diferentes operaciones que se realizarán sobre la base de datos.
 
 Para declarar las operaciones es necesario utilizar las etiquetas @Insert, @Update, @Delete, que se corresponden con las operaciones de inserción, actualización y borrado de tuplas de la base de datos.
 
