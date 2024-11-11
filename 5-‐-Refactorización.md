@@ -8,7 +8,7 @@ Debido a que la organización del código en paquetes no quedaba del todo clara,
 
 ## Nueva organización del contenido
 
-En el apartado [Organización del contenido](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/wiki/Proyecto-GPS-&-ASEE#organizaci%C3%B3n-del-contenido) se puede ver cómo estaba organizado el código anteriormente. A continuación, se muestra la nueva organización:
+En el apartado [Organización del contenido](https://github.com/xFranMe/moviecheck/wiki/4-%E2%80%90-Implementaci%C3%B3n-inicial#organizaci%C3%B3n-del-contenido) se puede ver cómo estaba organizado el código anteriormente. A continuación, se muestra la nueva organización:
 
 ![Nueva organización del contenido](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/code_refact/codeOrganization.png)
 
