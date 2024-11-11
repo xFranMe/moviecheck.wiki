@@ -37,7 +37,7 @@ En la interfaz diseñada se incluyeron los siguientes patrones:
 
 Ignorando las pantallas de Inicio de sesión y Registro, el diagrama resultante de la propuesta inicial es el siguiente:
 
-![Mapa de Navegación](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/initial_proposal/mapa_navegacion_inicial.png)
+![Mapa de Navegación](https://github.com/xFranMe/moviecheck/blob/main/wiki_images/initial_proposal/mapa_navegacion_inicial.png)
 
 ##  Mock-UP
 
@@ -45,7 +45,7 @@ El Mock-Up de la aplicación presentado en un inicio consiste en un prototipo in
 
 Inicialmente, se pensó la aplicación para que fuese ejecutada únicamente en modo retrato (_portrait_), como podría ser el caso de aplicaciones como Instagram o Reddit. Además, quedó abierta la posibilidad de adaptarla a dispositivos con pantallas grandes. A continuación se ofrece la alternativa que se contempló para integra la pantalla Detalle de una obra con la vista de cuadrícula de la pantalla Explorar. De forma similar se procedería con las pantallas Favoritos y Pendientes.
 
-![Pantallas Originales](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/initial_proposal/PantallasOriginales.png)
+![Pantallas Originales](https://github.com/xFranMe/moviecheck/blob/mainwiki_images/initial_proposal/PantallasOriginales.png)
 
 Como resultado de combinar las dos pantallas anteriores se tiene lo siguiente:
 
@@ -55,7 +55,7 @@ Como resultado de combinar las dos pantallas anteriores se tiene lo siguiente:
 
 En este apartado se muestra un diagrama que refleja cómo se realizaría la navegación entre las distintas pantallas presentadas en el Mock-Up. En él, las conexiones dibujadas en verde representan los cambios de pantalla, es decir, acciones realizadas sobre la interfaz que "cambian" al usuario de ubicación. El resto de colores representan acciones que afectan a la pantalla en la que se encuetra el usuario, como por ejemplo, añadir un comentario, eliminar una obra de favoritos, introducir una valoración, etc.
 
-![MockUp + Navegación](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/initial_proposal/ASEE_GB01_Mockup_inicial.png)
+![MockUp + Navegación](https://github.com/xFranMe/moviecheck/blob/main/wiki_images/initial_proposal/ASEE_GB01_Mockup_inicial.png)
 
 # Trabajo desarrollado
 
@@ -96,10 +96,10 @@ Los patrones empleados coinciden exactamente con los propuestos anteriormente. A
 
 El diagrama resultante no ha variado, puesto que, como ya se ha comentado, se ha desarrollado la aplicación de forma fiel a la idea que se tenía en mente y que se ha presentado en la sección anterior. Por ello, aquí se vuelve a incluir el mismo diagrama: 
 
-![Mapa de Navegación](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/initial_proposal/mapa_navegacion_inicial.png)
+![Mapa de Navegación](https://github.com/xFranMe/moviecheck/blob/main/wiki_images/initial_proposal/mapa_navegacion_inicial.png)
 
 ##  IU + Navegación
 
 Anteriormente se presentó un Mock-Up de la aplicación para echar un primer vistazo a cómo sería su aspecto visual y la interacción con los distintos elementos de la IU permitiendo la navegación. En este caso no se incluye un nuevo Mock-Up, puesto que la aplicación ya está disponible en GitHub para su acceso. Es por ello que, a continuación, únicamente se incluye el diagrama que refleja cómo se realiza la navegación entre las distintas pantallas implementadas en la aplicación. 
 
-![IU + Navegación](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/implementation/Mockup_IU.svg)
+![IU + Navegación](https://github.com/xFranMe/moviecheck/blob/main/wiki_images/implementation/Mockup_IU.svg)
