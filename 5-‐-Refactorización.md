@@ -1,4 +1,4 @@
-En este apartado se aborda el estado final del proyecto tras realizar una refactorización del código. Así, en los siguientes subapartados se van a tratar los componentes que constituyen el producto una vez refactorizado, qué patrones arquitectónicos se han incluido y cómo se ha logrado su interacción. Finalmente, se proprociona también un resumen de las carcaterísticas principales con las que cuenta la aplicación desarrollada.
+Tras realizar una refactorización del código, en los siguientes subapartados se van a tratar los componentes que constituyen el producto, qué patrones arquitectónicos se han incluido y cómo se ha logrado su interacción. Finalmente, se proprociona también un resumen de las carcaterísticas principales con las que cuenta la aplicación desarrollada.
 
 En la página [6 - Implementación (tras refactorización)](https://github.com/xFranMe/moviecheck/wiki/6-%E2%80%90-Implementaci%C3%B3n-(tras-refactorizaci%C3%B3n)) se aborda con más detalle cómo ha sido el trabajo con los patrones arquitectónicos introducidos.
 
