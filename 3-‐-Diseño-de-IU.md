@@ -1,8 +1,6 @@
-En esta página se muestra la propuesta inicial de interfaz de usuario (IU) junto al resultdo final de la misma una vez implementada.
+A continuación se muestra la propuesta inicial de interfaz de usuario (IU) junto al resultado final de la misma una vez implementada.
 
 # Propuesta inicial
-
-En este apartado se proporciona un vistazo a la propuesta inicial para la organización y el diseño de las pantallas de la aplicación.
 
 ##  Mapa de navegación
 
