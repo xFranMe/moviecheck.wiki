@@ -41,7 +41,7 @@ Ignorando las pantallas de Inicio de sesión y Registro, el diagrama resultante 
 
 ##  Mock-UP
 
-El Mock-Up de la aplicación presentado en un inicio consiste en un prototipo interactivo realizado con la herramienta de Justinmind. En este [enlace](https://drive.google.com/file/d/12Tfz-K5kiAiWnUCHkIHOUEWBtA1l1GAm/view?usp=sharing) se puede acceder a la carpeta que contiene dicho prototipo. Para ejecutarlo es suficiente con abrir en un navegador el archivo _index.html_ una vez descargado y descomprimido el fichero enlazado.
+El Mock-Up de la aplicación presentado en un inicio consiste en un prototipo interactivo realizado con la herramienta de Justinmind.
 
 Inicialmente, se pensó la aplicación para que fuese ejecutada únicamente en modo retrato (_portrait_), como podría ser el caso de aplicaciones como Instagram o Reddit. Además, quedó abierta la posibilidad de adaptarla a dispositivos con pantallas grandes. A continuación se ofrece la alternativa que se contempló para integra la pantalla Detalle de una obra con la vista de cuadrícula de la pantalla Explorar. De forma similar se procedería con las pantallas Favoritos y Pendientes.
 
