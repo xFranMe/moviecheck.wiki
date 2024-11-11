@@ -10,7 +10,7 @@ Debido a que la organización del código en paquetes no quedaba del todo clara,
 
 En el apartado [Organización del contenido](https://github.com/xFranMe/moviecheck/wiki/4-%E2%80%90-Implementaci%C3%B3n-inicial#organizaci%C3%B3n-del-contenido) se puede ver cómo estaba organizado el código anteriormente. A continuación, se muestra la nueva organización:
 
-![Nueva organización del contenido](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/code_refact/codeOrganization.png)
+![Nueva organización del contenido](https://github.com/xFranMe/moviecheck/blob/main/wiki_images/code_refact/codeOrganization.png)
 
 Como se puede observar, el paquete "**ui**" ya no existe. Este contenía únicamente los fragmentos asociados a las cuatro secciones relacionadas por la _**Bottom Navigation Bar**_. Se ha decidido simplemente llevar todo este contenido al paquete "**fragments**".
 
@@ -27,7 +27,7 @@ El resto de paquetes no han sido modificados.
 
 A continuación, se muestra el diagrama de componentes resultante de realizar la refactorización:
 
-![Diagrama de componentes](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/code_refact/Components.jpg)
+![Diagrama de componentes](https://github.com/xFranMe/moviecheck/blob/main/wiki_images/code_refact/Components.jpg)
 
 En el anterior diagrama se pueden observar las dependencias existentes entre los distintos componentes. Se tienen así las siguientes partes muy bien diferenciadas:
 
