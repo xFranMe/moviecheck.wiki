@@ -59,7 +59,7 @@ En este apartado se muestra un diagrama que refleja cómo se realizaría la nave
 
 # Trabajo desarrollado
 
-Partiendo de los aspectos considerados inicialmente que han sido expuestos a lo largo de la sección anterior, a continuación se presenta el trabajo desarrollado relativo al diseño de la interfaz de usuario de la aplicación. Tras esto, se abordarán detalles más concretos de cómo ha sido la implementación.
+Partiendo de los aspectos considerados en la propuesta inicial que han sido expuestos a lo largo de la sección anterior, a continuación se presenta el trabajo desarrollado relativo al diseño de la IU y cuál ha sido el resultado final.
 
 ## Mapa de navegación
 
