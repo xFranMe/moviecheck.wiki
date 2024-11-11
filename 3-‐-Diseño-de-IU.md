@@ -45,7 +45,7 @@ El Mock-Up de la aplicación presentado en un inicio consiste en un prototipo in
 
 Inicialmente, se pensó la aplicación para que fuese ejecutada únicamente en modo retrato (_portrait_), como podría ser el caso de aplicaciones como Instagram o Reddit. Además, quedó abierta la posibilidad de adaptarla a dispositivos con pantallas grandes. A continuación se ofrece la alternativa que se contempló para integra la pantalla Detalle de una obra con la vista de cuadrícula de la pantalla Explorar. De forma similar se procedería con las pantallas Favoritos y Pendientes.
 
-![Pantallas Originales](https://github.com/xFranMe/moviecheck/blob/mainwiki_images/initial_proposal/PantallasOriginales.png)
+![Pantallas Originales](https://github.com/xFranMe/moviecheck/blob/main/wiki_images/initial_proposal/PantallasOriginales.png)
 
 Como resultado de combinar las dos pantallas anteriores se tiene lo siguiente:
 
