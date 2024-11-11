@@ -12,15 +12,15 @@ En esta ocasión se indican todos los casos de uso que conforman la aplicación 
 #  Casos de uso no estructurales
 
 * Eliminar usuario
-* Añadir pantalla de detalle de usuario (Consultar usuario)
+* Consultar usuario (Añadir pantalla de detalle de usuario)
 * Eliminar comentario
-* Añadir pantalla de detalle de una obra (Consultar obra)
-* Añadir tabs para navegar dentro del detalle de una obra
+* Consultar obra (Añadir pantalla de detalle de una obra)
+* Navegar entre vistas de una obra (Añadir tabs para navegar dentro del detalle de una obra)
 * Desmarcar obra como "Favorita"
 * Desmarcar obra como "Pendiente"
-* Añadir pantalla de visualización de una lista (“Favoritos” y “Pendientes”)
-* Añadir filtros de búsqueda por título y etiquetas.
-* Añadir pantalla "Acerca de"
+* Consultar “Favoritos” y “Pendientes” (Añadir pantalla de visualización de una lista)
+* Filtrar resultados (Añadir filtros de búsqueda por título y etiquetas)
+* Consultar información acerca de la app (Añadir pantalla "Acerca de")
 
 # Requisitos funcionales
 
