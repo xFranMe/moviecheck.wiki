@@ -133,7 +133,7 @@ annotationProcessor "androidx.room:room-compiler:2.4.3"
 
 En este caso room ofrece un sistema de capas que realizará todo el trabajo de datos:
 
-![Room](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/implementation/room.png)
+![Room](https://github.com/xFranMe/moviecheck/blob/main/wiki_images/implementation/room.png)
 
 En la capa superior se encuentra la base de datos donde se almacenará toda la información local de la aplicación.
 
