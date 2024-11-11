@@ -2,7 +2,7 @@ A continuación, se aborda con mayor nivel de detalle la implementación de los 
 
 #  Modelo de datos
 
-El modelo de datos sobre el que se ha trabajado se trata de un modelo relacional, es decir, una forma de representar los datos a través de tablas con tuplas y columnas. Como ya se ha indicado anteriormente, para esta tarea se ha hecho uso de Room. Además, anteriormente ya se ha reflejado el esquema de datos que ha sido volcado sobre las tablas pertinentes. Esto último se puede encontrar en el apartado [Esquema de datos](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/wiki/Proyecto-GPS-&-ASEE#esquema-de-datos). 
+El modelo de datos sobre el que se ha trabajado se trata de un modelo relacional, es decir, una forma de representar los datos a través de tablas con tuplas y columnas. Como ya se ha indicado anteriormente, para esta tarea se ha hecho uso de Room. Además, anteriormente ya se ha reflejado el esquema de datos que ha sido volcado sobre las tablas pertinentes. Esto último se puede encontrar en el apartado [Esquema de datos](https://github.com/xFranMe/moviecheck/wiki/4-%E2%80%90-Implementaci%C3%B3n-inicial#esquema-de-datos). 
 
 #  Implementación de patrones arquitectónicos
 
