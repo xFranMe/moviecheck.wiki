@@ -1,6 +1,8 @@
-A continuación se muestra la propuesta inicial de interfaz de usuario (IU) junto al resultado final de la misma una vez implementada.
+A continuación, se muestra la propuesta inicial de interfaz de usuario (IU) junto al resultado final de la misma una vez implementada.
 
 # Propuesta inicial
+
+La propuesta inicial para el aspecto visual de la aplicación se refleja a través del siguiente mapa de navegación y mock-up.
 
 ##  Mapa de navegación
 
