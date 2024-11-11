@@ -1,4 +1,4 @@
-En este apartado se aborda con mayor nivel de detalle la implementación de los patrones arquitectónicos introducidos en el apartado de [Diseño Arquitectónico](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/wiki/Proyecto-GPS-&-ASEE#dise%C3%B1o-arquitect%C3%B3nico).
+A continuación, se aborda con mayor nivel de detalle la implementación de los patrones arquitectónicos introducidos en la página anterior.
 
 #  Modelo de datos
 
