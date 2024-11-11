@@ -28,7 +28,7 @@ A continuación, se exponen detalles considerados importantes e interesantes par
 
 La lógica con la que se ha trabajado en la aplicación se representa a través del siguiente diagrama UML:
 
-![Esquema de datos](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/implementation/MovieCheck_DataSchema_Implemented.jpg)
+![Esquema de datos](https://github.com/xFranMe/moviecheck/blob/main/wiki_images/implementation/MovieCheck_DataSchema_Implemented.jpg)
 
 En el anterior esquema se encuentran los principales tipos de datos con los que se trabaja en la aplicación:
 
@@ -71,7 +71,7 @@ En el anterior esquema se encuentran los principales tipos de datos con los que 
 
 A continuación se muestra la organización del contenido del proyecto desde la vista de Android:
 
-![Organización del contenido](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/implementation/archive_folders.png)
+![Organización del contenido](https://github.com/xFranMe/moviecheck/blob/main/wiki_images/implementation/archive_folders.png)
 
 * **manifests**: contiene el archivo de manifiesto que describe los componentes de la aplicación.
 * **activities**: paquete que contiene las actividades implementadas.
@@ -157,7 +157,7 @@ Posteriormente todas las operaciones definidas dentro de las interfaces del DAO 
 
 ## Diagrama de módulos
 
-![Diagrama de módulos](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/blob/master/wiki_images/implementation/Diagrama%20de%20componentes%20ASEE.png)
+![Diagrama de módulos](https://github.com/xFranMe/moviecheck/blob/main/wiki_images/implementation/Diagrama%20de%20componentes%20ASEE.png)
 
 ## Aspectos de interés de la implementación de los módulos
 
