@@ -1,1 +1,0 @@
-Siguiente página: [2 - Análisis](https://github.com/xFranMe/moviecheck/wiki/2-%E2%80%90-An%C3%A1lisis)
