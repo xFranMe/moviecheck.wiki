@@ -1,6 +1,6 @@
 En este apartado se aborda el estado final del proyecto tras realizar una refactorización del código. Así, en los siguientes subapartados se van a tratar los componentes que constituyen el producto una vez refactorizado, qué patrones arquitectónicos se han incluido y cómo se ha logrado su interacción. Finalmente, se proprociona también un resumen de las carcaterísticas principales con las que cuenta la aplicación desarrollada.
 
-Adicionalmente, en el apartado de [Implementación](https://github.com/UniExtremadura/proyecto-gps-asee-2022-23-gb01/wiki/Proyecto-GPS-&-ASEE#implementaci%C3%B3n-1) se aborda con más detalle cómo ha sido el trabajo con los patrones arquitectónicos introducidos.
+En la página [6 - Implementación (tras refactorización)](https://github.com/xFranMe/moviecheck/wiki/6-%E2%80%90-Implementaci%C3%B3n-(tras-refactorizaci%C3%B3n)) se aborda con más detalle cómo ha sido el trabajo con los patrones arquitectónicos introducidos.
 
 #  Decisiones tomadas
 
